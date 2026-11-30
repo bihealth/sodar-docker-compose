@@ -1,9 +1,9 @@
 # SODAR Docker Compose Changelog
 
-## current
+## Unreleased
 
-- Integrate `mango` service into the dev and prod stacks (#123, #137, #140)
-- Add ManGO environment variables (#137)
+- Add ManGO integration (#123, #137, #140)
+- Update env vars for SODAR v1.4 (#139)
 
 ## v1.3-2 (2026-09-15)
 
