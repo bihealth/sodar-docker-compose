@@ -1,5 +1,13 @@
 # SODAR Docker Compose Changelog
 
+## v1.4-1 (2026-12-16)
+
+- Add ManGO integration (#123, #137, #140)
+- Add LDAP env var defaults (#142)
+- Update env vars for SODAR v1.4 (#139)
+- Upgrade to davrods-docker v4.3.5_1.5.2-2 (#144)
+- Fix sssd missing template errors (#131)
+
 ## v1.3-2 (2026-09-15)
 
 - Add traefik v3 migration docs (#120)
