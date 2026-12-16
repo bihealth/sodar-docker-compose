@@ -4,6 +4,7 @@
 
 - Add ManGO integration (#123, #137, #140)
 - Update env vars for SODAR v1.4 (#139)
+- Upgrade to davrods-docker v4.3.5_1.5.2-2 (#144)
 
 ## v1.3-2 (2026-09-15)
 
