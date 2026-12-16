@@ -1,5 +1,9 @@
 # SODAR Docker Compose Changelog
 
+## Unreleased
+
+- Upgrade to sodar-server v1.4.0-0 (#146)
+
 ## v1.4-1 (2026-12-16)
 
 - Add ManGO integration (#123, #137, #140)
