@@ -6,7 +6,7 @@ domains = DOMAIN
 [pam]
 offline_credentials_expiration = 3
 
-[domain/CHARITE]
+[domain/EXAMPLE]
 ldap_uri = ldap://ldap.example.com
 #
 # To use a CA certificate:
